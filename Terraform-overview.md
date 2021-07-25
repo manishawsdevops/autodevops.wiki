@@ -1,1 +1,1 @@
-This page for terraform automation
+This page is for terraform automation
